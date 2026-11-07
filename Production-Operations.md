@@ -1,5 +1,15 @@
 # 部署、升级与备份恢复
 
+## 2026-11-07 候选与生产边界更新
+
+此前“完整四平台生命周期尚无通过证据”的描述已经过期。rc19 `v0.3.19-rc.1` 绑定主线 `46766fd4326c370e0a5eeaa8de50235b5abb4a16`；[run 41942118701](https://github.com/lsgoodlionel/star-survey/actions/runs/41942118701) 已成功，Ubuntu 22.04/24.04 × amd64/arm64 四个平台的候选安装、真实升级、恢复与卸载，以及聚合门禁和候选签名/独立验证通过。详见 [#33](https://github.com/lsgoodlionel/star-survey/issues/33)。
+
+`promotable=true` 只表示技术候选门禁，发布 job 为 skipped，不是正式 Release 或生产授权。正式作者全业务旅程、公开 TLS、最终追溯与生产准出仍分别核验，[#34](https://github.com/lsgoodlionel/star-survey/issues/34) 保持开放。[PR #90](https://github.com/lsgoodlionel/star-survey/pull/90) 的预览/中继与受控恢复仍在未合并开发轨道，不能沿用 rc19 生命周期成功宣称新代码已经候选验收。11 月 7 日 Wave 3/4 分支测试也不能替代这些门禁。
+
+下方保留早期操作导航与基线快照，不据此改写历史失败。
+
+## 原有说明与 2026-11-02 历史快照
+
 **权威操作手册：** [Survey 单机生产部署](https://github.com/lsgoodlionel/star-survey/blob/main/platform/deploy/production/README.md)。本页只提供入口与验收边界；不要从 Wiki 摘要直接执行生产变更。
 
 生产目标为 Ubuntu 22.04/24.04 × AMD64/ARM64 的单机 Docker Compose 部署。安装使用同一 Release 的 manifest、校验过的 bundle 和固定 digest 镜像；公开入口仅由 Caddy 提供 80/443。凭据由安装过程写入受限文件，不写进仓库、Wiki、CI 日志或 Release 资产。

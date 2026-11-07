@@ -1,5 +1,11 @@
 # 架构与能力概览
 
+## 2026-11-07 状态说明
+
+已重新读取主线 `46766fd4326c370e0a5eeaa8de50235b5abb4a16` 的能力映射，统计仍是 **accepted 0、partial 11、not_started 1**。该机器记录与开发进度是不同层次：Wave 5 功能/自动化阶段已完成（[#31](https://github.com/lsgoodlionel/star-survey/issues/31)），rc19 四平台候选生命周期已通过（[#33](https://github.com/lsgoodlionel/star-survey/issues/33)），但不扩大为整体生产 Accepted。最新已合并、未合并分支和本地结果请看 [[Wave 进度|Wave-Status]]。以下保留初始架构说明及 11 月 2 日历史快照。
+
+## 原有说明与 2026-11-02 历史快照
+
 Survey 的业务事实来源是 Platform Service。Admin Web 通过同源 `/v1` 访问平台；平台经 Publish Gateway 与 LimeSurvey 引擎及自有插件交互。作答者访问引擎，正式答卷再进入平台投影。业务用户不通过 LimeSurvey `/admin` 完成日常工作。
 
 | 组件 | 职责 | 仓库入口 |
