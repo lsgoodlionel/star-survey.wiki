@@ -1,5 +1,23 @@
 # Wave 进度
 
+## 2026-11-11 阶段快照
+
+当前 `main` 为 [`4756b6dc59`](https://github.com/lsgoodlionel/star-survey/commit/4756b6dc59b3b8f8bc7ceb44ad07ea57bb49c215)，[Survey CI 42962958268](https://github.com/lsgoodlionel/star-survey/actions/runs/42962958268) 结论为 success。本节只汇总阶段，精确证据以各 Issue 开头的「当前状态」为准。
+
+| 阶段 | 看板状态 | 要点 |
+| --- | --- | --- |
+| Wave 0 [#37](https://github.com/lsgoodlionel/star-survey/issues/37) | 验收中 | 02 需求矩阵已入库，第六道追溯闸门在 main 上对账通过（#117）；能力映射还没有六层 Accepted |
+| Wave 1 [#39](https://github.com/lsgoodlionel/star-survey/issues/39) | 验收中 | 等待在新的不可变候选上用正式组织身份走完连续旅程 |
+| Wave 2 [#36](https://github.com/lsgoodlionel/star-survey/issues/36) | 完成 | — |
+| Wave 3 [#38](https://github.com/lsgoodlionel/star-survey/issues/38) | 验收中 | 转为 Accepted 的条件已写入 roadmap（#113）：在新候选上用正式身份完成数据和导出旅程 |
+| Wave 4 [#40](https://github.com/lsgoodlionel/star-survey/issues/40) | 验收中 | 等待新候选上的正式运营身份验收；#35 的延期范围不变 |
+| Wave 5 [#31](https://github.com/lsgoodlionel/star-survey/issues/31) | 完成 | VoiceOver 人工验收 #41 已由 Owner 记录并关闭 |
+| Wave 6 [#32](https://github.com/lsgoodlionel/star-survey/issues/32) / [#33](https://github.com/lsgoodlionel/star-survey/issues/33) / [#34](https://github.com/lsgoodlionel/star-survey/issues/34) | 开发中 / 验收中 / 验收中 | 受控恢复执行端仍处于阻断状态（#108、#114 已合并，#118 是 Draft）；rc21 的准出范围见 [#119](https://github.com/lsgoodlionel/star-survey/issues/119)（Owner 已选方案 B：生命周期与恢复分开准出） |
+
+- **Release**：首个预发布 [v0.3.19-rc.1](https://github.com/lsgoodlionel/star-survey/releases/tag/v0.3.19-rc.1) 已于 2026-11-10 发出，不是 stable，也不是生产验收。它的提交早于 #94–#100 等修复，不能代替新候选用于 Wave 1/3/4 的验收。`v0.3.20-rc.1` 被原生阻断挡住，记为不合格，不复用。
+- **下一版本范围**：见 [#106](https://github.com/lsgoodlionel/star-survey/issues/106) 和 #107，还在等 Owner 决定。
+- **仍未完成**：受控恢复执行端、rc21 原生验收、正式组织身份旅程、生产部署与公网 TLS、能力映射六层对账、正式版准出。
+
 ## 2026-11-07 开发与验证快照
 
 当前 `main` 为 [`46766fd4326c370e0a5eeaa8de50235b5abb4a16`](https://github.com/lsgoodlionel/star-survey/commit/46766fd4326c370e0a5eeaa8de50235b5abb4a16)。以下明确区分主线交付、未合并分支验证、本地修改和生产准出；本次仅同步记录，没有合并代码或发布 Release。
